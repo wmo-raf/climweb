@@ -23,7 +23,7 @@ These include:
 Here the NMHSs input the different types of hazards they monitor. They can select the hazards from a WMO predefined list
 of hazards or create a new custom hazard/event type. Each hazard type can be associated with an Icon
 
-![CAP Hazard Types](../../_static/images/cap/CAP_hazard_types.png "CAP Hazard Types")
+![CAP Hazard Types](../../_static/images/cap/CAP_Hazard_types.png "CAP Hazard Types")
 
 ## Assigning Event Codes
 
@@ -67,7 +67,7 @@ To add one or more languages, the Language code such as fr and Language name suc
 useful when creating multiple Alert Infos for a CAP Alert where one alert info corresponds to another one Alert info by
 its translated language.
 
-![CAP Languages](../../_static/images/cap/CAP_languages.png "CAP Languages")
+![CAP Languages](../../_static/images/cap/cap_languages.png "CAP Languages")
 
 ---
 
