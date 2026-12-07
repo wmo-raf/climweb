@@ -13,7 +13,7 @@ affine==2.4.0
     # via rasterio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.14.3
+aiohttp==3.14.4
     # via django-nextjs
 aiosignal==1.4.0
     # via aiohttp
@@ -23,7 +23,7 @@ annotated-types==0.7.0
     # via pydantic
 anyascii==0.3.2
     # via wagtail
-anyio==4.8.0
+anyio==4.14.2
     # via watchfiles
 asgiref==3.8.1
     # via
@@ -45,7 +45,7 @@ attrs==24.3.0
     #   referencing
     #   service-identity
     #   twisted
-autobahn==24.4.2
+autobahn==26.7.1
     # via daphne
 automat==24.8.1
     # via twisted
@@ -69,7 +69,7 @@ cachetools==5.5.1
     #   large-image
 cairocffi==1.7.1
     # via cairosvg
-cairosvg==2.9.0
+cairosvg==2.9.1
     # via geomanager
 cap-composer==1.3.7
     # via -r base.in
@@ -77,6 +77,8 @@ capvalidator==0.1.0.dev4
     # via cap-composer
 cartopy==0.24.1
     # via -r base.in
+cbor2==6.3.0
+    # via autobahn
 celery==5.5.2
     # via
     #   -r base.in
@@ -86,7 +88,7 @@ celery==5.5.2
     #   forecastmanager
 celery-singleton==0.3.1
     # via -r base.in
-certifi==2024.12.14
+certifi==2026.11.20
     # via
     #   fiona
     #   mailchimp-marketing
@@ -98,6 +100,7 @@ certifi==2024.12.14
     #   signxml
 cffi==2.0.0
     # via
+    #   autobahn
     #   cairocffi
     #   cryptography
     #   pynacl
@@ -180,7 +183,7 @@ deprecated==1.3.1
     #   opentelemetry-semantic-conventions
 dj-database-url==2.3.0
     # via -r base.in
-django==5.2.16
+django==5.2.17
     # via
     #   -r base.in
     #   channels
@@ -324,7 +327,7 @@ django-vue-utils==0.1.7
     # via -r base.in
 django-widget-tweaks==1.5.0
     # via -r base.in
-djangorestframework==3.15.2
+djangorestframework==3.18.2
     # via
     #   climweb-wdqms
     #   django-large-image
@@ -349,7 +352,7 @@ et-xmlfile==2.0.0
     # via openpyxl
 feedparser==6.0.11
     # via cap-composer
-filelock==3.29.1
+filelock==4.2.1
     # via django-large-image
 filetype==1.2.0
     # via willow
@@ -478,6 +481,8 @@ morecantile==6.2.0
     # via rio-cogeo
 mrml==0.2.0
     # via cap-composer
+msgpack==1.2.4
+    # via autobahn
 multidict==6.1.0
     # via
     #   aiohttp
@@ -500,7 +505,7 @@ numpy==2.0.2
     #   rioxarray
     #   shapely
     #   xarray
-oauthlib==3.2.2
+oauthlib==4.0.0
     # via requests-oauthlib
 openpyxl==3.1.5
     # via wagtail
@@ -624,7 +629,7 @@ pdf2image==1.17.0
     # via
     #   -r base.in
     #   cap-composer
-pillow==12.3.0
+pillow==13.0.0
     # via
     #   cairosvg
     #   large-image
@@ -654,7 +659,7 @@ protobuf==5.29.6
     #   proto-plus
 psycopg2==2.9.10
     # via -r base.in
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via
     #   pyasn1-modules
     #   rsa
@@ -675,7 +680,7 @@ pydyf==0.11.0
     # via weasyprint
 pygments==2.20.0
     # via cap-composer
-pyjwt==2.13.0
+pyjwt==2.15.1
     # via djangorestframework-simplejwt
 pynacl==1.6.2
     # via paramiko
@@ -798,11 +803,9 @@ six==1.17.0
     #   mailchimp-marketing
     #   python-dateutil
     #   wagtail-2fa-v6
-sniffio==1.3.1
-    # via anyio
-soupsieve==2.9.2
+soupsieve==4.0
     # via beautifulsoup4
-sqlparse==0.5.5
+sqlparse==0.6.0
     # via
     #   django
     #   django-debug-toolbar
@@ -820,9 +823,9 @@ tinyhtml5==2.0.0
     # via weasyprint
 tqdm==4.67.1
     # via django-deep-translator
-twisted[tls]==26.4.0
+twisted[tls]==26.10.0rc1
     # via daphne
-txaio==23.1.1
+txaio==26.11.1
     # via autobahn
 typing-extensions==4.15.0
     # via
@@ -849,11 +852,13 @@ tzdata==2025.2
     #   django-celery-beat
     #   kombu
     #   pandas
+ujson==6.1.0
+    # via autobahn
 uritemplate==4.1.1
     # via
     #   drf-spectacular
     #   google-api-python-client
-urllib3==2.7.0
+urllib3==2.8.0
     # via
     #   -r base.in
     #   docker
@@ -868,7 +873,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wagtail==7.3.2
+wagtail==7.3.4
     # via
     #   -r base.in
     #   adm-boundary-manager
@@ -969,7 +974,7 @@ watchfiles==1.0.4
     # via uvicorn
 wcwidth==0.2.13
     # via prompt-toolkit
-weasyprint==69.0
+weasyprint==70.0
     # via
     #   -r base.in
     #   cap-composer
@@ -999,11 +1004,11 @@ xarray==2025.4.0
     #   rioxarray
 xmltodict==0.14.2
     # via cap-composer
-yarl==1.18.3
+yarl==1.25.1
     # via aiohttp
 zipp==3.21.0
     # via importlib-metadata
-zope-interface==7.2
+zope-interface==8.7
     # via twisted
 zopfli==0.2.3.post1
     # via fonttools
@@ -1012,7 +1017,5 @@ zopfli==0.2.3.post1
 setuptools==83.0.0
     # via
     #   -r base.in
-    #   autobahn
     #   django-positions
     #   incremental
-    #   zope-interface
