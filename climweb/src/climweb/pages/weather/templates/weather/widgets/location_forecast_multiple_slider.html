@@ -242,7 +242,14 @@
     /* mount the initial tab slider after layout settles */
     var initialEl = document.querySelector('.day-forecast-slider.initial-active');
     if (initialEl) {
-      /* rAF + setTimeout(0) guarantees two full paint cycles */
+      /* rAF + setTimeout(0) guarantees two full paint cycles 
+      Mount only after the browser has rendered once:
+         1. rAF runs the callback in the next render step, just before paint
+         2. the callback queues setTimeout(0), a task for the next loop turn
+         3. the browser renders (slider not built yet: Glide's CSS gives
+            each slide width:100%, so one stretched card shows)
+         4. the timeout macrotask runs and mounts the slider
+      */
       requestAnimationFrame(function () {
         setTimeout(function () {
           activeSlider = initMultiSlider(initialEl.id);
@@ -267,12 +274,11 @@
               activeSlider = null;
             }
 
-            /* same double-defer for tab switches */
-            requestAnimationFrame(function () {
-              setTimeout(function () {
-                activeSlider = initMultiSlider(sliderId);
-              }, 0);
-            });
+            /* On tab switch, change the old double-defer logic as this
+            previously caused flashing of underlying Glide slider.
+            Instead, initialize the multislider immediately.
+            */
+            activeSlider = initMultiSlider(sliderId);
 
           } else {
             box.classList.add('is-hidden');
