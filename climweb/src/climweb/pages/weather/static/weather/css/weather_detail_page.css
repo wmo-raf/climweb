@@ -201,7 +201,10 @@
 .wd-panels { background: #f8f9fb; }
 
 .wd-panel { display: block; }
-.wd-hidden { display: none; }
+/* Override later component rules that prevent wd-hidden
+  from being hidden
+   (e.g. .wd-graph-text { display: flex }) */
+.wd-hidden { display: none !important; }
 
 /* ── TABLE ── */
 .wd-table-wrap {
